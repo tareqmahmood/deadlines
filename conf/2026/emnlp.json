@@ -1,0 +1,20 @@
+{
+  "title": "EMNLP",
+  "year": 2026,
+  "venue": "Budapest, Hungary",
+  "start": "2026-10-24",
+  "end": "2026-10-29",
+  "areas": [
+    "ML"
+  ],
+  "cfp_link": "https://2026.emnlp.org/calls/main_conference_papers/",
+  "deadlines": [
+    {
+      "season": null,
+      "abstract_deadline": null,
+      "paper_deadline": "2026-05-25 23:59:59",
+      "author_notification": "2026-08-20 00:00:00",
+      "timezone": "UTC-12"
+    }
+  ]
+}

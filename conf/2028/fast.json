@@ -1,0 +1,27 @@
+{
+  "title": "FAST",
+  "year": 2028,
+  "venue": "Seattle, WA, USA",
+  "start": "2028-02-28",
+  "end": "2028-03-01",
+  "areas": [
+    "SYS"
+  ],
+  "cfp_link": "https://www.usenix.org/conference/fast28/call-for-papers",
+  "deadlines": [
+    {
+      "season": "Spring",
+      "paper_deadline": "2027-03-16 23:59:59",
+      "abstract_deadline": null,
+      "author_notification": "2027-06-03 00:00:00",
+      "timezone": "UTC-12"
+    },
+    {
+      "season": "Fall",
+      "paper_deadline": "2027-09-07 23:59:59",
+      "abstract_deadline": null,
+      "author_notification": "2027-12-07 00:00:00",
+      "timezone": "UTC-12"
+    }
+  ]
+}

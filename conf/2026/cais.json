@@ -1,0 +1,21 @@
+{
+  "title": "CAIS",
+  "year": 2026,
+  "venue": "San Jose, CA, USA",
+  "start": "2026-05-26",
+  "end": "2026-05-29",
+  "areas": [
+    "ML",
+    "SYS"
+  ],
+  "cfp_link": "https://www.caisconf.org/pages/cfp/",
+  "deadlines": [
+    {
+      "season": null,
+      "abstract_deadline": null,
+      "paper_deadline": "2026-02-27 23:59:59",
+      "author_notification": "2026-04-21 00:00:00",
+      "timezone": "UTC-12"
+    }
+  ]
+}

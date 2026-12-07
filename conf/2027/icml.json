@@ -1,0 +1,20 @@
+{
+  "title": "ICML",
+  "year": 2027,
+  "venue": "Rio de Janeiro, Brazil",
+  "start": "2027-07-31",
+  "end": "2027-08-06",
+  "areas": [
+    "ML"
+  ],
+  "cfp_link": "https://icml.cc/Conferences/2027/CallForPapers",
+  "deadlines": [
+    {
+      "season": null,
+      "paper_deadline": "2027-01-22 23:59:59",
+      "abstract_deadline": "2027-01-14 23:59:59",
+      "author_notification": "2027-05-03 23:59:59",
+      "timezone": "UTC-12"
+    }
+  ]
+}

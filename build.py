@@ -28,6 +28,7 @@ VENUE_COORDS = {
     "Crete, Greece": [35.24, 24.81],
     "Edinburgh, UK": [55.95, -3.19],
     "Huntington Beach, CA, USA": [33.66, -117.99],
+    "Montreal, QC, Canada": [45.50, -73.57],
     "Pittsburgh, PA, USA": [40.44, -79.99],
     "Prague, Czechia": [50.08, 14.44],
     "Providence, RI, USA": [41.82, -71.41],
